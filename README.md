@@ -1,68 +1,44 @@
-# CodeIgniter 4 Application Starter
+# E-Service SKCK & STNK System (Admin Panel + REST API)
 
-## What is CodeIgniter?
+This project is a web-based administrative system built using CodeIgniter 4, integrated with a RESTful API to support mobile applications for managing SKCK and STNK service requests.
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+## System Overview
+This system is designed to simulate a real-world public service workflow where users submit requests via a mobile application, and administrators manage and verify the data through a web-based admin panel.
 
-This repository holds a composer-installable app starter.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
+## Features
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+### Admin Panel
+- Manage SKCK & STNK service requests
+- Verify submitted data and documents
+- Approve or reject applications
+- Monitor request status (pending, approved, rejected)
+- Dashboard overview
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+### REST API
+- RESTful API endpoints for mobile integration
+- JSON-based data communication
+- Input validation and data processing
+- Secure data handling
 
-## Installation & updates
+## Workflow
+1. User submits request via mobile application
+2. Data is sent to backend through REST API
+3. Admin reviews and verifies request
+4. Admin approves or rejects request
+5. Status is updated and returned to mobile app
 
-`composer create-project codeigniter4/appstarter` then `composer update` whenever
-there is a new release of the framework.
+## Tech Stack
+- Backend: CodeIgniter 4 (PHP)
+- API: RESTful API
+- Database: MySQL
+- Frontend: Bootstrap / HTML / CSS
 
-When updating, check the release notes to see if there are any changes you might need to apply
-to your `app` folder. The affected files can be copied or merged from
-`vendor/codeigniter4/framework/app`.
+## Installation
+1. Clone this repository
+2. Run `composer install`
+3. Copy `.env.example` to `.env`
+4. Configure database settings
+5. Run `php spark serve`
 
-## Setup
-
-Copy `env` to `.env` and tailor for your app, specifically the baseURL
-and any database settings.
-
-## Important Change with index.php
-
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
-
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
-
-**Please** read the user guide for a better explanation of how CI4 works!
-
-## Repository Management
-
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
-
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
-
-## Server Requirements
-
-PHP version 8.1 or higher is required, with the following extensions installed:
-
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
-
-> [!WARNING]
-> - The end of life date for PHP 7.4 was November 28, 2022.
-> - The end of life date for PHP 8.0 was November 26, 2023.
-> - If you are still using PHP 7.4 or 8.0, you should upgrade immediately.
-> - The end of life date for PHP 8.1 will be December 31, 2025.
-
-Additionally, make sure that the following extensions are enabled in your PHP:
-
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+## Screenshots
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/215410b9-3609-47c6-b21b-7ccc3ea02fb5" />
